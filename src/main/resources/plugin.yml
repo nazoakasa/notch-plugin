@@ -1,0 +1,6 @@
+name: NotchPlugin
+main: com.example.notch.NotchPlugin
+version: 1.0
+api-version: 1.16
+commands: {}
+description: Change player name and skin to Notch with unique numbering.
